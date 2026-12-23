@@ -1,3 +1,5 @@
 (sym_lib_table
-  (lib (name Multi-out-Buffer-rescue)(type Legacy)(uri ${KIPRJMOD}/Multi-out-Buffer-rescue.lib)(options "")(descr ""))
+	(version 7)
+	(lib (name "Multi-out-Buffer-rescue") (type "Legacy") (uri "${KIPRJMOD}/Multi-out-Buffer-rescue.lib") (options "") (descr ""))
+	(lib (name "Multi-out-Buffer-cache") (type "Legacy") (uri "/Users/mmora/Dev/PCBs/multi-out-buffer/Multi-out-Buffer-cache.lib") (options "") (descr "Legacy project cache library"))
 )
